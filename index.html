@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <main class="contenedor">
+        <h1>Cartera de Proyectos de Inversión Minera 2024</h1>
+
+        <section class="card">
+            <h2>Datos generales</h2>
+
+            <label for="montoAnterior">Monto julio 2023:</label>
+            <input type="number" id="montoAnterior" value="53130">
+
+            <label for="montoActual">Monto actual 2024:</label>
+            <input type="number" id="montoActual" value="54556">
+
+            <button id="btnCalcular">Calcular aumento</button>
+
+            <div id="resultado" class="resultado"></div>
+        </section>
+
+        <section class="card">
+            <h2>Nuevos proyectos incorporados</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Proyecto</th>
+                        <th>Inversión US$ millones</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaProyectos"></tbody>
+            </table>
+
+            <div id="resumenProyectos" class="resultado"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
